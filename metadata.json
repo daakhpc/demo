@@ -1,0 +1,5 @@
+{
+  "name": "College Admission Form Demo",
+  "description": "A demo application showcasing a college admission form with Phone.Email verification. Users verify their phone number, which then pre-fills the mobile number field in the admission form.",
+  "requestFramePermissions": []
+}
